@@ -9,11 +9,11 @@
         "wallpapers": "wallpapers"
       },
       "locked": {
-        "lastModified": 1795651433,
-        "narHash": "sha256-2aTVjeeQ7ewm3KU4JkuOddBU9Ugeuo1aR/9raXPW3gg=",
+        "lastModified": 1796006437,
+        "narHash": "sha256-3aw5z+ywAdkM1l1ucEg22BvM7kdG42nLxqvaAPVRZKY=",
         "owner": "lemueldls",
         "repo": "assets",
-        "rev": "266688f6efe6e40ed85ddaa0bcf41d3258623a79",
+        "rev": "11e8cf870459dd83c2c4cf631be13bc773f35c89",
         "type": "github"
       },
       "original": {
@@ -53,6 +53,102 @@
       "original": {
         "owner": "ipetkov",
         "repo": "crane",
+        "type": "github"
+      }
+    },
+    "dank-qml-common": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795893148,
+        "narHash": "sha256-Dz2T8v1bbcTynRxiV1A1LgM0Xvj0o17xVd3NqJvJiqA=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
+        "rev": "b49d077946e3e25f2bd7b0fc389e3bee07fb1dbc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
+        "type": "github"
+      }
+    },
+    "dms": {
+      "inputs": {
+        "dank-qml-common": "dank-qml-common",
+        "dux-qt-base": "dux-qt-base",
+        "flake-compat": "flake-compat",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796000913,
+        "narHash": "sha256-rK5JIVhy9+krRmURLqGHG67s+ZRUD3XfRrNIZd5M0sw=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-shell",
+        "rev": "f1cb53422ff521ca65c8d0368eeca434f147a089",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-shell",
+        "type": "github"
+      }
+    },
+    "dms-plugin-registry": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795965085,
+        "narHash": "sha256-rLGME+VHvk3IaKIecxYHN7WRvJ8spqDbbdljHvTFD0M=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-plugin-registry",
+        "rev": "4dc3b1ee7f9c68440d7832096d584c87181b89ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-plugin-registry",
+        "type": "github"
+      }
+    },
+    "dux-qt-base": {
+      "inputs": {
+        "nixpkgs": [
+          "dms",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795884140,
+        "narHash": "sha256-XhDnipbruT9Fs6FShVNpUNBIlC0Vs6Ebs6KSFv/xuRo=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-base",
+        "rev": "053a45d0df74dfc4e0cf47e358b7448c8a0b75d8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-base",
+        "type": "github"
+      }
+    },
+    "flake-compat": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
         "type": "github"
       }
     },
@@ -116,15 +212,16 @@
     "iosevka-upstream": {
       "flake": false,
       "locked": {
-        "lastModified": 1790459617,
-        "narHash": "sha256-JJBsmUtWv8n4IO2AleO/Z1CI2Vbpc1JcwfwJMEUzkLU=",
+        "lastModified": 1795703179,
+        "narHash": "sha256-/wT9TH212ytHM8nntUc9Hh+jMPtaA0WbFdavlFvH/s0=",
         "owner": "be5invis",
         "repo": "Iosevka",
-        "rev": "2487637bb71f41b2a66134afd9faa6c316e5a438",
+        "rev": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
         "type": "github"
       },
       "original": {
         "owner": "be5invis",
+        "ref": "v34.9.2",
         "repo": "Iosevka",
         "type": "github"
       }
@@ -219,11 +316,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "lastModified": 1795911899,
+        "narHash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg=",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -246,11 +343,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795745122,
-        "narHash": "sha256-N/7kyclnRCYhFkDm/wd54JuWTAH+oj8iScl8jb9OcU4=",
-        "rev": "2ced669bc364aaadc953d5891c0d3edb6f521a00",
+        "lastModified": 1795963614,
+        "narHash": "sha256-IZIoFLlkJAW0aMWocIJ99SocfGk1WFrUiDZCH1UdUe0=",
+        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15358.2ced669bc364/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15439.9aa1957a9779/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -270,27 +367,6 @@
       "original": {
         "id": "nixpkgs",
         "type": "indirect"
-      }
-    },
-    "noctalia": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795931370,
-        "narHash": "sha256-qKNwlP4iYAYzKH9rWHbuvti01GbvuAMdXllt+2fFZdc=",
-        "owner": "noctalia-dev",
-        "repo": "noctalia",
-        "rev": "4ac6ff8189fb8db4d23157a411176153412194c7",
-        "type": "github"
-      },
-      "original": {
-        "owner": "noctalia-dev",
-        "ref": "cachix",
-        "repo": "noctalia",
-        "type": "github"
       }
     },
     "pam-shim": {
@@ -316,11 +392,12 @@
       "inputs": {
         "assets": "assets",
         "catppuccin": "catppuccin",
+        "dms": "dms",
+        "dms-plugin-registry": "dms-plugin-registry",
         "home-manager": "home-manager",
         "niri": "niri",
         "nixpkgs": "nixpkgs_3",
         "nixpkgs-unstable": "nixpkgs-unstable",
-        "noctalia": "noctalia",
         "pam-shim": "pam-shim"
       }
     },

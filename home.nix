@@ -98,7 +98,6 @@ in
 
       unstable.typst
 
-      monaspace
       assets.fonts.asterism-text
       assets.fonts.asterism-slim
       assets.fonts.asterism-code

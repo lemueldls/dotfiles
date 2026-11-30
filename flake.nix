@@ -9,27 +9,27 @@
       "flakes"
     ];
 
-    substituters = [ "https://cache.nixos.org" ];
     trusted-users = [
       "root"
       "@wheel"
       "nixbld"
       "lemuel"
     ];
-    trusted-public-keys = [ "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=" ];
     extra-substituters = [
       "https://nix-community.cachix.org"
       "https://devenv.cachix.org"
       "https://lemueldls.cachix.org"
+      "https://catppuccin.cachix.org"
       "https://niri.cachix.org"
-      "https://noctalia.cachix.org"
+      # "https://noctalia.cachix.org"
     ];
     extra-trusted-public-keys = [
       "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
       "devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw="
       "lemueldls.cachix.org-1:aA3BhKvBO5krZ577ISCfJkIFhvYjvwTe7fIfu9J/+Ho="
+      "catppuccin.cachix.org-1:noG/4HkbhJb+lUAdKrph6LaozJvAeEEZj4N732IysmU="
       "niri.cachix.org-1:Wv0OmO7PsuocRKzfDoJ3mulSl7Z6oezYhGhR+3W2964="
-      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+      # "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     ];
   };
 
@@ -63,8 +63,17 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/cachix";
+    # noctalia = {
+    #   url = "github:noctalia-dev/noctalia/cachix";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
+
+    dms = {
+      url = "github:duxlabs-dev/dux-shell";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    dms-plugin-registry = {
+      url = "github:duxlabs-dev/dux-plugin-registry";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -105,10 +114,15 @@
 
             # inputs.plasma-manager.homeModules.plasma-manager
 
-            inputs.niri.homeModules.niri
-            inputs.noctalia.homeModules.default
-
             inputs.catppuccin.homeModules.catppuccin
+
+            inputs.niri.homeModules.niri
+
+            # inputs.noctalia.homeModules.default
+
+            inputs.dms.homeModules.niri
+            inputs.dms.homeModules.dank-material-shell
+            inputs.dms-plugin-registry.homeModules.default
           ];
         };
       };
