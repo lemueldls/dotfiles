@@ -59,11 +59,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1796716516,
-        "narHash": "sha256-ETnqtgZsygUi9u16ZCgfb4/6PjbwGBkeDp2WyXyhCIQ=",
+        "lastModified": 1796782924,
+        "narHash": "sha256-OhpCoC4dDxXrgJ3X74lpl1sSpSNXKg3qGQ+q3xak1o0=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "34841fa41555bd0269713f9cbfadecd972d12d52",
+        "rev": "ae0ca2c392eb526c57e1e66a2a2598a5a235e822",
         "type": "github"
       },
       "original": {
@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796718717,
-        "narHash": "sha256-KUrtG0C8S4SxLvGeKYRV1pA3ixrWSxLSe1xpgnl6HGk=",
+        "lastModified": 1796808435,
+        "narHash": "sha256-WlTBZsTTlxjCW2RDf8VVNt/magxvLh1IcgCbeyI0Jds=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "6c009e7cdf0d6fc1953623adc86564cc00e32cc4",
+        "rev": "2f29431ecdff098e87da1613229c9d826d7cb5d8",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796720710,
-        "narHash": "sha256-Th44CsxJHriejpgxg0Gw8wXxqI9oTRHX63hDZDrXmkg=",
+        "lastModified": 1796805193,
+        "narHash": "sha256-EV8UU69fuaqgJ1kTqERXY8JZQxiQqVtGV6wdQ7Zlk1k=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "e5d61842dfe19b1303e695104a18f8edb9745592",
+        "rev": "02ca2eba4e32dae9a0793fc11549680b325df89f",
         "type": "github"
       },
       "original": {
@@ -316,11 +316,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
