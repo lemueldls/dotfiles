@@ -59,11 +59,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1797360255,
-        "narHash": "sha256-uefdI9q6ueRyXpjQPNEPhhtTdvBTQyDaVQ3szlQIMGY=",
+        "lastModified": 1797453937,
+        "narHash": "sha256-nlyJGlFAZLzR7toe1iFEYSTCI39BQkRMskbLefY1UAQ=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "139bd75926639578672aff54eda6cb1a8220c094",
+        "rev": "91da78d41a3177fd2eb2366a27c8ddcb9fe1e130",
         "type": "github"
       },
       "original": {
@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797410970,
-        "narHash": "sha256-TDRUiqnqWIXjWbneIXjc8zKiaeaQSM0xC5iSDbLODSw=",
+        "lastModified": 1797487657,
+        "narHash": "sha256-cprAIIPVEeaKcmds/99hMDXiCkPVCTsWWbyVHUoJYso=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "544841444a55c1ac8f454614cfe51d7ad580cab1",
+        "rev": "af24c026f207166f2491748c88747564df4c8c39",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797417689,
-        "narHash": "sha256-K4P7sv4Rxt6bSnFUnzJsExp7rCn4RGDnQtkpVZohUxA=",
+        "lastModified": 1797475080,
+        "narHash": "sha256-jCdUbFw2iApsGTy66ybaryRUYtAINoMZyvTSkN1hffk=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "ed9246f5a3a4b9bff172fea7b693029a715a2e13",
+        "rev": "e7d9bcb6a8d521c8e72fa7154e73bbf1b921865a",
         "type": "github"
       },
       "original": {
@@ -123,11 +123,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797389818,
-        "narHash": "sha256-tDUfRAeEou4L3sUgBH+jWcP/yMY3xkl7RkqrEQVIBiY=",
+        "lastModified": 1797452917,
+        "narHash": "sha256-BUzHmYnUAxwdqLk8KIgK/0oQAeCpZB5gGAEvhMTDfEk=",
         "owner": "duxlabs-dev",
         "repo": "dux-qt-runtime",
-        "rev": "1e4dee0527af4718b30093e6d2d5c5992ed857b3",
+        "rev": "8cc86404398735a1a0f17343e64d401e03804d1c",
         "type": "github"
       },
       "original": {
