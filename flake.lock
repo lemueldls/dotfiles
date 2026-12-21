@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797640759,
-        "narHash": "sha256-UM6ZfNAjmC5qUrXHAcKipZvwIQK/c9rVQJsnoH/yLGc=",
+        "lastModified": 1797832590,
+        "narHash": "sha256-L8S343xtairngFipdJf/Xjp/0kGvxFGWLYY/BZtPZ9g=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "0b4a0239121c370553caa3e104ba1109a6620691",
+        "rev": "e8b7204a3f3feca8d4838b1b31e37f91d40c79ce",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797735312,
-        "narHash": "sha256-Hn+kURYHZy9isgEBBkUd0+l62jqDAt5LHK4gPg+cxOQ=",
+        "lastModified": 1797822713,
+        "narHash": "sha256-cXghzx5ypEeNakBXutO9Yi1xjY70L//scymu/EYjltY=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "3343c680ef86f11d8ca5c51d03b0b23f49251e34",
+        "rev": "337ed603bfc881ae7a192a74934fd59dc9b1c8bd",
         "type": "github"
       },
       "original": {
@@ -343,11 +343,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797616968,
-        "narHash": "sha256-QR8u5FJ4XVs3j0rjf4Rxvz5QCF3jckwu717IXJZtna8=",
-        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+        "lastModified": 1797783218,
+        "narHash": "sha256-1nw/5WETlxksvE+mS0nFXz0+0ehvfzJdO2rwKKTZ+3M=",
+        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16147.048a61b1bf7f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16188.9412c2842aee/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
