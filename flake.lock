@@ -59,11 +59,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1797621214,
-        "narHash": "sha256-83b/9FNZjseoJp8Ova+v8dOrYs/T1B1F62QPe3VaFnE=",
+        "lastModified": 1797892717,
+        "narHash": "sha256-Bq7CQ/SOLn3NYOmZ7w4a/RM7SFsgnd8y/wU+Ck82pyg=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "e34fbea8972dfa64049ffc4cfd009d94cde0ee9e",
+        "rev": "a9d9a33ffddbfedf51f8715622a022bd0746df4c",
         "type": "github"
       },
       "original": {
@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797832590,
-        "narHash": "sha256-L8S343xtairngFipdJf/Xjp/0kGvxFGWLYY/BZtPZ9g=",
+        "lastModified": 1797911191,
+        "narHash": "sha256-3u2RU63xyR2FmVEmTK85BCd8iOGtfuHSsKL1UE0EiJ0=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "e8b7204a3f3feca8d4838b1b31e37f91d40c79ce",
+        "rev": "9b8399966ab3a56125fc1da1e0175c5fb624e738",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797822713,
-        "narHash": "sha256-cXghzx5ypEeNakBXutO9Yi1xjY70L//scymu/EYjltY=",
+        "lastModified": 1797915485,
+        "narHash": "sha256-w+fmuFV3YJ8eU90T6l0UEY2x1A8zSCGo/DD6cSJd1ck=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "337ed603bfc881ae7a192a74934fd59dc9b1c8bd",
+        "rev": "672d7dcb9e5cb623ebd3c0186181082c650882fa",
         "type": "github"
       },
       "original": {
