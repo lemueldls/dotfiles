@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798090090,
-        "narHash": "sha256-ji/Lk1y0JLOlCnaLotwSqFl3OH9D2pAq7MgCddf8H80=",
+        "lastModified": 1798170563,
+        "narHash": "sha256-MbRToy5lWpTuxudFYY6yPmZNxGrMVs404S/zA1Pt5o8=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "9d24443e62758617403b4727eee083f7a27af404",
+        "rev": "527496a79c61b61d6fe01097fd121350c7d6ad1b",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798085939,
-        "narHash": "sha256-KCw55mq+4ilTYkwufBtIfQOe7o40s4xJYP45XxjlMGg=",
+        "lastModified": 1798171223,
+        "narHash": "sha256-QQhWjc2faA6CeG8EJCDEzzj6nNbqxU5752a8zDoQ2/s=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "f6306d8d38562bcdb372be07e7366ee9bc755037",
+        "rev": "e95262d1898768bd1582d1590839a1e9b5d3e836",
         "type": "github"
       },
       "original": {
