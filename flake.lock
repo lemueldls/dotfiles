@@ -82,11 +82,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798170563,
-        "narHash": "sha256-MbRToy5lWpTuxudFYY6yPmZNxGrMVs404S/zA1Pt5o8=",
+        "lastModified": 1798253824,
+        "narHash": "sha256-x1PeiJf+PXU3J3qHzxOD0sm9LOyCXR9qAN3clJXoG4A=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "527496a79c61b61d6fe01097fd121350c7d6ad1b",
+        "rev": "b85a16b8de7610ca1c3cbda55cf02d25968b96d9",
         "type": "github"
       },
       "original": {
@@ -102,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798171223,
-        "narHash": "sha256-QQhWjc2faA6CeG8EJCDEzzj6nNbqxU5752a8zDoQ2/s=",
+        "lastModified": 1798257405,
+        "narHash": "sha256-RDqgVdIHXNZpR2+lgG8CKVhLe3VuCr+HQdAQse/ZrY0=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "e95262d1898768bd1582d1590839a1e9b5d3e836",
+        "rev": "8ec3f228c914851592affa1fe5ab9fdba6a854c8",
         "type": "github"
       },
       "original": {
@@ -316,11 +316,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "lastModified": 1798133650,
+        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -343,11 +343,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797892221,
-        "narHash": "sha256-xUqZotkV4NBYjNU878x82/ptmEITZUkX3MWHIJBOuKo=",
-        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
+        "lastModified": 1798067562,
+        "narHash": "sha256-rRXkkNxJAzRqZvPSsjykoALx6VuNF60s+G+7QrN21po=",
+        "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16219.d2459b10f99a/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16276.90465a9eff07/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
